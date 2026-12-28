@@ -259,6 +259,8 @@ footer { width: 100%; max-width: 960px; margin: 56px auto 0; }
   .sign { justify-content: space-between; padding: 0 4px; }
 }
 
+.fine { margin-top: 12px; text-align: center; color: var(--frost); font-size: 16px; }
+
 .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
 
 /* ---------- широкий экран и альбомная ориентация ---------- */
